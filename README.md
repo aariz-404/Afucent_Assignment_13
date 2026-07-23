@@ -23,6 +23,11 @@ Assignment 13/
 ├── app/
 │   └── main.py
 │
+├── screenshots/
+│
+├── mini_project/
+│   └── main.py
+│
 ├── requirements.txt
 ├── README.md
 └── .venv/
